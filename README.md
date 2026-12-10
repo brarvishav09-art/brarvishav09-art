@@ -64,12 +64,4 @@
   <img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=brarvishav09-art&theme=tokyonight&hide_border=true&background=0D1117&ring=F43F5E&fire=F43F5E&currStreakLabel=F43F5E" alt="GitHub Streak" />
 </div>
 
-<!-- Uncomment this block once you add the snake GitHub Action below!
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/brarvishav09-art/brarvishav09-art/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/brarvishav09-art/brarvishav09-art/output/github-contribution-grid-snake.svg" />
-    <img alt="Animated contribution snake" src="https://raw.githubusercontent.com/brarvishav09-art/brarvishav09-art/output/github-contribution-grid-snake-dark.svg" />
-  </picture>
-</div>
--->
+
